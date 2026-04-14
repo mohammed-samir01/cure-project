@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'الإعدادات',
+    'settings' => 'الإعدادات',
+    'logo' => 'الشعار',
+    'site_name' => 'اسم الموقع',
+    'contact_email' => 'البريد الإلكتروني للتواصل',
+    'phone' => 'رقم الهاتف',
+    'address' => 'العنوان',
+    'description' => 'الوصف',
+    'footer_section' => 'محتوى الفوتر',
+    'footer_tagline' => 'وصف العلامة التجارية',
+    'footer_phone' => 'هاتف الفوتر',
+    'footer_email' => 'بريد الفوتر',
+    'footer_address' => 'عنوان الفوتر',
+    'social_section' => 'روابط التواصل الاجتماعي',
+    'social_facebook' => 'رابط فيسبوك',
+    'social_whatsapp' => 'رابط واتساب',
+    'social_youtube' => 'رابط يوتيوب',
+    'social_linkedin' => 'رابط لينكدإن',
+    'save' => 'حفظ الإعدادات',
+    'success' => 'تم حفظ الإعدادات بنجاح',
+    'errors' => 'حدثت أخطاء أثناء الحفظ:',
+];

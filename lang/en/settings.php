@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Settings',
+    'settings' => 'Settings',
+    'logo' => 'Logo',
+    'site_name' => 'Site Name',
+    'contact_email' => 'Contact Email',
+    'phone' => 'Phone',
+    'address' => 'Address',
+    'description' => 'Description',
+    'footer_section' => 'Footer content',
+    'footer_tagline' => 'Brand description',
+    'footer_phone' => 'Footer phone',
+    'footer_email' => 'Footer email',
+    'footer_address' => 'Footer address',
+    'social_section' => 'Social links',
+    'social_facebook' => 'Facebook URL',
+    'social_whatsapp' => 'WhatsApp URL',
+    'social_youtube' => 'YouTube URL',
+    'social_linkedin' => 'LinkedIn URL',
+    'save' => 'Save Settings',
+    'success' => 'Settings saved successfully',
+    'errors' => 'There were some errors:',
+];

@@ -1,0 +1,67 @@
+<?php
+
+return [
+    'title' => 'تذاكر الدعم',
+    'heading' => 'تذاكر الدعم',
+    'filters' => [
+        'all_statuses' => 'كل الحالات',
+        'open' => 'مفتوحة',
+        'pending' => 'قيد المعالجة',
+        'closed' => 'مغلقة',
+        'all_priorities' => 'كل الأولويات',
+        'low' => 'منخفضة',
+        'medium' => 'متوسطة',
+        'high' => 'عالية',
+        'filter' => 'تصفية',
+    ],
+    'table' => [
+        'number' => '#',
+        'contact' => 'بيانات المتصل',
+        'subject' => 'الموضوع',
+        'priority' => 'الأولوية',
+        'status' => 'الحالة',
+        'assigned' => 'المعيّن',
+        'updated' => 'آخر تحديث',
+        'view' => 'عرض',
+        'no_results' => 'لا توجد نتائج',
+    ],
+    'priority' => [
+        'low' => 'منخفضة',
+        'medium' => 'متوسطة',
+        'high' => 'مرتفعة',
+    ],
+    'status' => [
+        'open' => 'مفتوحة',
+        'pending' => 'قيد المعالجة',
+        'closed' => 'مغلقة',
+    ],
+    'details_title' => 'التذكرة رقم #:id',
+    'details_card' => 'تفاصيل التذكرة',
+    'thread_title' => 'المحادثة',
+    'back' => 'رجوع',
+    'no_messages' => 'لا يوجد رسائل بعد',
+    'fields' => [
+        'subject' => 'الموضوع',
+        'contact_name' => 'اسم المتصل',
+        'priority' => 'الأولوية',
+        'status' => 'الحالة',
+        'assigned' => 'المسؤول',
+        'source' => 'المصدر',
+        'created_at' => 'تاريخ الإنشاء',
+    ],
+    'status_form' => [
+        'title' => 'إدارة التذكرة',
+        'unassigned' => 'غير معيّن',
+        'submit' => 'تحديث التذكرة',
+    ],
+    'reply_form' => [
+        'title' => 'إرسال رد',
+        'message' => 'نص الرسالة',
+        'status' => 'تغيير الحالة بعد الرد',
+        'submit' => 'إرسال الرد',
+    ],
+    'labels' => [
+        'admin' => 'موظف الدعم',
+        'customer' => 'العميل',
+    ],
+];
